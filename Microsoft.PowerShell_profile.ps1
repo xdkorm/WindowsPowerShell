@@ -15,9 +15,9 @@ function cl {
 
 Remove-Item Alias:cls -Force -ErrorAction SilentlyContinue
 
-function cls { 
+function cls {
     Clear-Host
-    Get-ChildItem 
+    Get-ChildItem
 }
 
 function cla {
@@ -27,7 +27,7 @@ function cla {
 
 function cll {
     Clear-Host
-    Get-ChildItem -Force | Format-Table Mode, LastWriteTime, Length, Name -AutoSize 
+    Get-ChildItem -Force | Format-Table Mode, LastWriteTime, Length, Name -AutoSize
 }
 
 function cr { cargo run }
