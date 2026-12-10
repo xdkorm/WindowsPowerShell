@@ -1,3 +1,7 @@
+Clear-Host
+
+Set-Alias fx hx
+
 Set-Alias c Clear-Host
 
 Set-Alias clr Clear-Host
